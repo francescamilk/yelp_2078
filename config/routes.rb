@@ -6,5 +6,10 @@ Rails.application.routes.draw do
       # generate custom non-paramentric routes nested inside /restaurants/...
       get :top
     end
+
+    member do
+      # generate custom paramentric routes nested inside /restaurants/:id...
+      get :chef
+    end
   end
 end
