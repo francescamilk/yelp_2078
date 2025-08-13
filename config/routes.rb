@@ -11,5 +11,11 @@ Rails.application.routes.draw do
       # generate custom paramentric routes nested inside /restaurants/:id...
       get :chef
     end
+
+    # /restaurants/:restaurant_id/reviews/new (new_restaurant_review_path)
+    resources :reviews, only: [ :new, :create ]
   end
+
+  # DELETE /reviews/:id
+  resources :reviews, only: :destroy
 end
