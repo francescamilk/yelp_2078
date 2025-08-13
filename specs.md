@@ -7,5 +7,5 @@
 
 **USER STORIES**
 As a user I can...
-[ ] see the top restaurants
+[X] see the top restaurants
 [ ] see details on a restaurant's chef
